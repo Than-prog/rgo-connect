@@ -1,6 +1,6 @@
 # RGO Connect
 
-An online reservation and pickup system for the **Registrar / General Office (RGO)** of **STI College Lipa**. Students reserve uniforms and school supplies, choose their own pickup schedule, and claim their items with a QR code or pickup code. RGO staff manage stock, schedules, claims, and student concerns from a separate staff site.
+An online reservation and pickup system for the **Resource Gateway Online** of **STI College Lipa**. Students reserve uniforms and school supplies, choose their own pickup schedule, and claim their items with a QR code or pickup code. RGO staff manage stock, schedules, claims, and student concerns from a separate staff site.
 
 > **Status:** school project, working prototype. See [Known limitations](#known-limitations) before using it in real operations.
 
