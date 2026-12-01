@@ -3,7 +3,7 @@
 # RGO Connect
 ### School Resource Availability, Pre-Order, and Pickup Management System
 
-RGO Connect is a web-based School Resource Availability, Pre-Order, and Pickup Management System designed for STI College. It aims to provide students with a convenient and organized way to browse available school resources, place pre-orders, and manage their pickup schedules without having to visit the RGO office just to check item availability.
+RGO Connect is a web-based School Resource Availability, Pre-Order, and Pickup Management System designed for STI College Lipa. It aims to provide students with a convenient and organized way to browse available school resources, place pre-orders, and manage their pickup schedules without having to visit the RGO office just to check item availability.
 
 The system also provides an administrative dashboard that allows authorized staff to manage orders, monitor inventory, update resource availability, and organize student pickup transactions.
 
@@ -58,8 +58,8 @@ The system was developed using the following web technologies:
 
 | Technology | Purpose |
 |---|---|
-| HTML5 | Provides the structure and content of the system. |
-| CSS3 | Handles the visual design, layout, responsiveness, and styling. |
+| HTML | Provides the structure and content of the system. |
+| CSS | Handles the visual design, layout, responsiveness, and styling. |
 | JavaScript | Manages system functionality, user interactions, and dynamic content. |
 | LocalStorage | Stores application data locally within the browser. |
 
