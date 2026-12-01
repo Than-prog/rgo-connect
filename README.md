@@ -257,5 +257,3 @@ Give each person their own account so the activity log shows who did what. To re
 
 - Project name: **RGO Connect**
 - School: STI College Lipa
-- Members: _add your names and roles here_
-- Adviser: _add your adviser's name here_
